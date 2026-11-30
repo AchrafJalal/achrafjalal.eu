@@ -1,0 +1,12 @@
+BEGIN:VCARD
+VERSION:3.0
+N:Jalal;Achraf;;;
+FN:Achraf Jalal
+TITLE:Consultant GRC & cybersécurité
+EMAIL;TYPE=INTERNET,PREF:achrafjalalpro@gmail.com
+TEL;TYPE=CELL:+33761507575
+URL:https://achrafjalal.eu
+X-SOCIALPROFILE;TYPE=linkedin:https://www.linkedin.com/in/achraf-jalal
+NOTE:Ingénieur ISEP · Mastère Spécialisé ESSEC × Télécom Paris · Ex-KPMG, Wavestone
+ADR;TYPE=WORK:;;;Paris;;;France
+END:VCARD
