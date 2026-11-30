@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Achraf Jalal — Consultant GRC & cybersécurité</title>
+<meta name="description" content="Achraf Jalal, ingénieur ISEP et diplômé du Mastère Spécialisé ESSEC × Télécom Paris. Consultant GRC, gouvernance des accès SAP, conformité cybersécurité et gestion de projet SI. Paris.">
+<meta property="og:title" content="Achraf Jalal — Consultant GRC & cybersécurité">
+<meta property="og:description" content="Gouvernance des accès, séparation des tâches SAP, conformité NIS2 / DORA et pilotage de projets SI.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://achrafjalal.eu/photo.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230C3B46'/%3E%3Ctext x='32' y='43' font-family='Georgia,serif' font-size='30' fill='%23C8A15A' text-anchor='middle'%3EAJ%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Hanken+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --petrol:#0C3B46;
+    --petrol-deep:#072831;
+    --ivory:#FAFBFA;
+    --ink:#0F1E24;
+    --muted:#5A6A70;
+    --line:#DFE6E5;
+    --gold:#C8A15A;
+    --gold-light:#E6CD98;
+    --aqua:#8FD3C9;
+    --tint:#EAF2F1;
+    --serif:"Instrument Serif", Georgia, serif;
+    --sans:"Hanken Grotesk", system-ui, sans-serif;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+  body{background:var(--ivory);color:var(--ink);font-family:var(--sans);font-size:1.0625rem;line-height:1.65;-webkit-font-smoothing:antialiased}
+  a{color:inherit}
+  :focus-visible{outline:2px solid var(--gold);outline-offset:3px;border-radius:4px}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 1.75rem}
+
+  /* ---------- HERO ---------- */
+  .hero{position:relative;background:var(--petrol);color:#fff;overflow:hidden;isolation:isolate}
+  .hero::before{ /* cursor-following light */
+    content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;
+    background:radial-gradient(520px circle at var(--mx,70%) var(--my,40%), rgba(143,211,201,.22), transparent 62%),
+               radial-gradient(900px circle at 100% 0%, rgba(200,161,90,.14), transparent 60%),
+               linear-gradient(160deg,var(--petrol) 0%,var(--petrol-deep) 100%);
+    transition:background-position .2s;
+  }
+  .hero::after{ /* fine grid texture */
+    content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;opacity:.07;
+    background-image:linear-gradient(#fff 1px,transparent 1px),linear-gradient(90deg,#fff 1px,transparent 1px);
+    background-size:56px 56px;
+    mask-image:radial-gradient(600px circle at var(--mx,70%) var(--my,40%),#000,transparent 70%);
+    -webkit-mask-image:radial-gradient(600px circle at var(--mx,70%) var(--my,40%),#000,transparent 70%);
+  }
+  .nav{display:flex;justify-content:flex-end;align-items:center;padding:1.6rem 0;gap:1rem;flex-wrap:wrap}
+  .monogram{font-family:var(--serif);font-size:1.6rem;line-height:1;color:var(--gold-light);text-decoration:none}
+  .nav ul{display:flex;gap:1.75rem;list-style:none;flex-wrap:wrap}
+  .nav ul a{color:rgba(255,255,255,.72);text-decoration:none;font-size:.95rem;font-weight:500}
+  .nav ul a:hover{color:#fff}
+
+  .hero-grid{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);gap:clamp(2rem,5vw,4.5rem);align-items:center;padding:clamp(1.5rem,4vh,3.5rem) 0 clamp(3.5rem,8vh,6rem)}
+  .status{display:inline-flex;align-items:center;gap:.55rem;font-size:.92rem;color:var(--aqua);font-weight:500}
+  .status::before{content:"";width:.5rem;height:.5rem;border-radius:50%;background:var(--aqua);box-shadow:0 0 0 4px rgba(143,211,201,.2)}
+  .hero h1{font-family:var(--serif);font-weight:400;font-size:clamp(3.4rem,8vw,6.4rem);line-height:.95;letter-spacing:-.01em;margin-top:1.1rem}
+  .hero .role{font-size:clamp(1.15rem,2vw,1.4rem);line-height:1.45;margin-top:1.5rem;max-width:30ch;color:#fff;font-weight:500}
+  .hero .intro{margin-top:1.25rem;max-width:50ch;color:rgba(255,255,255,.7)}
+  .actions{display:flex;gap:.8rem;margin-top:2.25rem;flex-wrap:wrap}
+  .btn{display:inline-block;padding:.85rem 1.4rem;border-radius:999px;font-weight:600;font-size:.97rem;text-decoration:none;transition:background .2s,color .2s,border-color .2s}
+  .btn-gold{background:var(--gold);color:var(--petrol-deep)}
+  .btn-gold:hover{background:var(--gold-light)}
+  .btn-line{border:1.5px solid rgba(255,255,255,.4);color:#fff}
+  .btn-line:hover{border-color:#fff;background:rgba(255,255,255,.08)}
+
+  .portrait{position:relative;justify-self:center;width:clamp(200px, min(26vw, calc((100vh - 240px) * .8)), 340px);perspective:900px}
+  .portrait-inner{position:relative;transform:rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg));transition:transform .25s ease-out;transform-style:preserve-3d}
+  .portrait-inner::before{content:"";position:absolute;inset:0;border:1.5px solid var(--gold);border-radius:24px;transform:translate(14px,14px)}
+  .portrait img{position:relative;z-index:1;display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:50% 30%;border-radius:24px;box-shadow:0 30px 60px -24px rgba(0,0,0,.5)}
+
+  /* ---------- SECTIONS ---------- */
+  section{padding:6rem 0}
+  section + section{border-top:1px solid var(--line)}
+  .sec-head{display:flex;align-items:baseline;gap:1.25rem;margin-bottom:3rem}
+  .sec-head h2{font-family:var(--serif);font-weight:400;font-size:clamp(2.4rem,4.5vw,3.4rem);line-height:1;letter-spacing:-.01em}
+  .sec-head span{flex:1;height:1px;background:linear-gradient(90deg,var(--gold),transparent)}
+
+  /* logos */
+  .logo{flex:none;width:112px;height:72px;border-radius:16px;background:#fff;border:1px solid var(--line);display:flex;align-items:center;justify-content:center;gap:10px;padding:0 12px;overflow:hidden;box-shadow:0 8px 20px -14px rgba(12,59,70,.45)}
+  .logo img{display:block;width:auto;height:auto;max-width:88px;max-height:46px;object-fit:contain}
+  .logo.duo{width:150px}
+  .logo.duo img{max-width:58px;max-height:50px}
+
+  /* experience timeline */
+  .timeline{position:relative;display:grid;gap:3.25rem}
+  .timeline::before{content:"";position:absolute;left:56px;top:72px;bottom:0;width:1px;background:var(--line)}
+  .job{display:grid;grid-template-columns:112px 1fr;gap:1.75rem;position:relative}
+  .job-head{display:flex;justify-content:space-between;align-items:baseline;gap:1rem;flex-wrap:wrap}
+  .job h3{font-family:var(--serif);font-weight:400;font-size:2rem;line-height:1.1}
+  .when{font-size:.9rem;color:var(--petrol);font-weight:600;background:var(--tint);padding:.25rem .75rem;border-radius:999px;white-space:nowrap}
+  .job .title{font-weight:600;margin-top:.35rem;font-size:1.05rem}
+  .job .ctx{font-size:.95rem;color:var(--muted)}
+  .job ul{margin-top:1rem;list-style:none;display:grid;gap:.55rem;max-width:72ch}
+  .job li{position:relative;padding-left:1.3rem}
+  .job li::before{content:"";position:absolute;left:0;top:.72em;width:.45rem;height:1px;background:var(--gold)}
+
+  /* education */
+  .edu{display:grid;grid-template-columns:repeat(2,1fr);gap:1.5rem}
+  .edu-item{display:flex;gap:1.25rem;align-items:flex-start;background:#fff;border:1px solid var(--line);border-radius:20px;padding:1.6rem}
+  .edu-item.wide{grid-column:1 / -1}
+  .edu-item h3{font-family:var(--serif);font-weight:400;font-size:1.55rem;line-height:1.15}
+  .edu-item .deg{font-weight:600;margin-top:.3rem}
+  .edu-item p{color:var(--muted);font-size:.96rem}
+  .edu-item .year{color:var(--petrol);font-weight:600;font-size:.9rem;margin-top:.5rem}
+
+  /* project */
+  .project{position:relative;overflow:hidden;border-radius:24px;padding:2.5rem;background:linear-gradient(135deg,var(--petrol) 0%,var(--petrol-deep) 100%);color:#fff;display:grid;grid-template-columns:1fr auto;gap:2rem;align-items:start}
+  .project::after{content:"";position:absolute;right:-120px;top:-120px;width:340px;height:340px;border-radius:50%;background:radial-gradient(circle,rgba(200,161,90,.35),transparent 70%)}
+  .project h3{font-family:var(--serif);font-weight:400;font-size:clamp(1.8rem,3vw,2.4rem);line-height:1.1;max-width:22ch}
+  .project p{margin-top:1rem;color:rgba(255,255,255,.78);max-width:62ch}
+  .project .stack{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:1.5rem}
+  .project .stack span{font-size:.85rem;padding:.3rem .8rem;border-radius:999px;border:1px solid rgba(255,255,255,.25);color:#fff}
+  .badge{position:relative;z-index:1;font-size:.85rem;font-weight:600;padding:.4rem .9rem;border-radius:999px;background:var(--gold);color:var(--petrol-deep);white-space:nowrap}
+
+  /* skills */
+  .skills{display:grid;grid-template-columns:repeat(2,1fr);gap:2.5rem 3rem}
+  .skills h3{font-weight:700;font-size:1rem;margin-bottom:.8rem;color:var(--petrol)}
+  .chips{display:flex;flex-wrap:wrap;gap:.5rem}
+  .chips span{font-size:.92rem;padding:.4rem .85rem;border-radius:999px;background:#fff;border:1px solid var(--line)}
+  .chips.key span{background:var(--tint);border-color:transparent;color:var(--petrol);font-weight:500}
+
+  /* contact */
+  .contact{background:var(--petrol);color:#fff;border-top:none}
+  .contact .wrap{display:grid;grid-template-columns:1.3fr 1fr;gap:3rem;align-items:end}
+  .contact h2{font-family:var(--serif);font-weight:400;font-size:clamp(2.4rem,5vw,4rem);line-height:1.02;max-width:16ch}
+  .contact .side{display:grid;gap:1rem;justify-items:start}
+  .contact .mail{font-size:1.15rem;color:var(--gold-light);text-decoration:none;border-bottom:1px solid rgba(230,205,152,.4)}
+  .contact .mail:hover{border-color:var(--gold-light)}
+  footer{background:var(--petrol-deep);color:rgba(255,255,255,.5);font-size:.88rem;padding:1.5rem 0}
+
+  @media (max-width:880px){
+    .hero-grid{grid-template-columns:1fr;gap:3rem;padding:2rem 0 4.5rem}
+    .portrait{justify-self:start;width:min(55vw,250px)}
+    .hero-grid > .portrait{order:-1}
+    .edu{grid-template-columns:1fr}
+    .skills{grid-template-columns:1fr}
+    .project{grid-template-columns:1fr;padding:2rem}
+    .project .badge{justify-self:start;grid-row:1}
+    .contact .wrap{grid-template-columns:1fr}
+    section{padding:4.5rem 0}
+  }
+  @media (max-width:560px){
+    .nav{justify-content:flex-start;padding:1.1rem 0}
+    .nav ul{gap:.4rem 1.1rem}
+    .nav ul a{font-size:.9rem}
+    .job{grid-template-columns:1fr;gap:.9rem}
+    .timeline::before{display:none}
+    .job h3{font-size:1.7rem}
+    .edu-item{flex-direction:column}
+  }
+</style>
+</head>
+<body>
+
+<header class="hero" id="top">
+  <div class="wrap">
+    <nav class="nav" aria-label="Navigation principale">
+      <ul>
+        <li><a href="#parcours">Parcours</a></li>
+        <li><a href="#formation">Formation</a></li>
+        <li><a href="#projets">Projets</a></li>
+        <li><a href="#competences">Compétences</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+
+    <div class="hero-grid">
+      <div>
+        <p class="status">Disponible pour un CDI à Paris</p>
+        <h1>Achraf Jalal</h1>
+        <p class="role">Consultant GRC et cybersécurité. Gouvernance des accès, conformité et pilotage de projets SI.</p>
+        <p class="intro">Ingénieur ISEP en sécurité numérique, diplômé du Mastère Spécialisé ESSEC × Télécom Paris. Passé par KPMG, sur la séparation des tâches dans SAP, et par Wavestone, sur l'homologation NIS d'un grand acteur de l'énergie.</p>
+        <div class="actions">
+          <!-- CV: réactiver quand CV_Achraf_Jalal.pdf est ajouté
+          <a class="btn btn-gold" href="CV_Achraf_Jalal.pdf" download>Télécharger mon CV</a>
+          -->
+          <a class="btn btn-gold" href="mailto:achrafjalalpro@gmail.com">Me contacter</a>
+          <a class="btn btn-line" href="https://www.linkedin.com/in/achraf-jalal" target="_blank" rel="noopener">LinkedIn</a>
+        </div>
+      </div>
+      <div class="portrait">
+        <div class="portrait-inner">
+          <img src="photo.jpg" alt="Portrait d'Achraf Jalal" width="900" height="900">
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section id="parcours">
+    <div class="wrap">
+      <div class="sec-head"><h2>Parcours</h2><span></span></div>
+      <div class="timeline">
+        <article class="job">
+          <span class="logo"><img src="img/kpmg.png" alt="KPMG"></span>
+          <div>
+            <div class="job-head"><h3>KPMG France</h3><span class="when">Sept. 2024 – déc. 2025</span></div>
+            <p class="title">Consultant GRC, gouvernance des accès</p>
+            <p class="ctx">Alternance de 15 mois, practice Risk &amp; Compliance, clients du secteur financier et de l'industrie</p>
+            <ul>
+              <li>Coordination de projets : recueil des besoins métiers, planification, suivi des actions et des livrables, reporting aux équipes métiers et techniques.</li>
+              <li>Analyse des risques d'accès sur SAP ECC et S/4HANA : contribution à la conception de matrices de séparation des tâches (SoD), identification des conflits, suivi des plans de remédiation.</li>
+              <li>Conception et build de rôles métiers SAP, accompagnement des équipes en recette (UAT) et suivi des corrections.</li>
+              <li>Benchmark de solutions GRC (SAP GRC Access Control, Saviynt…) pour orienter les choix d'outillage des clients.</li>
+              <li>Thèse professionnelle : « Optimisation de la gestion des risques SoD : de la gouvernance réactive à une approche proactive pilotée par le risque ».</li>
+            </ul>
+          </div>
+        </article>
+        <article class="job">
+          <span class="logo"><img src="img/wavestone.png" alt="Wavestone"></span>
+          <div>
+            <div class="job-head"><h3>Wavestone</h3><span class="when">Janv. – juin 2024</span></div>
+            <p class="title">Consultant CTO Advisory, conformité cybersécurité et homologation NIS</p>
+            <p class="ctx">Stage de 6 mois, mission chez un grand acteur du secteur de l'énergie</p>
+            <ul>
+              <li>Pilotage d'un projet d'homologation NIS : suivi des actions et des échéances, animation des réunions et comptes rendus avec les équipes SSI, métiers et MOA, travaux de PRA/PCA.</li>
+              <li>Constitution du dossier d'homologation : cartographie du SI, revue des flux et des procédures de sauvegarde.</li>
+              <li>Étude sur la sécurité des données dans les services d'IA générative (LLM, RGPD).</li>
+            </ul>
+          </div>
+        </article>
+        <article class="job">
+          <span class="logo"><img src="img/stairwage.png" alt="Stairwage"></span>
+          <div>
+            <div class="job-head"><h3>Stairwage</h3><span class="when">Sept. 2022 – janv. 2023</span></div>
+            <p class="title">Relation client et support technique</p>
+            <p class="ctx">Stage, start-up fintech d'avances sur salaire</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="formation">
+    <div class="wrap">
+      <div class="sec-head"><h2>Formation</h2><span></span></div>
+      <div class="edu">
+        <div class="edu-item">
+          <span class="logo duo"><img src="img/essec.png" alt="ESSEC Business School"><img src="img/telecom.png" alt="Télécom Paris"></span>
+          <div>
+            <h3>ESSEC Business School &amp; Télécom Paris</h3>
+            <p class="deg">Mastère Spécialisé Management des Systèmes d'Information en Réseaux</p>
+            <p>Stratégie SI, cybersécurité, transformation digitale, gouvernance IT, gestion de projets.</p>
+            <p class="year">2024 – 2025</p>
+          </div>
+        </div>
+        <div class="edu-item">
+          <span class="logo"><img src="img/isep.png" alt="ISEP"></span>
+          <div>
+            <h3>ISEP</h3>
+            <p class="deg">Diplôme d'ingénieur</p>
+            <p>Majeure Sécurité numérique et réseaux, mineure Architecture SI. Semestres à Taylor's University (Kuala Lumpur) et Wrexham Glyndŵr University (Pays de Galles).</p>
+            <p class="year">2019 – 2024</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="projets">
+    <div class="wrap">
+      <div class="sec-head"><h2>Projets</h2><span></span></div>
+      <article class="project">
+        <div style="position:relative;z-index:1">
+          <h3>Analyse des conflits SoD assistée par IA</h3>
+          <p>Un outil open source qui détecte les conflits de séparation des tâches dans une extraction de rôles SAP, évalue leur niveau de risque et propose, grâce à un modèle de langage, une explication métier et des pistes de remédiation ou de contrôles compensatoires.</p>
+          <div class="stack"><span>Python</span><span>LLM</span><span>SAP SoD</span><span>Bientôt sur GitHub</span></div>
+        </div>
+        <span class="badge">En cours</span>
+      </article>
+    </div>
+  </section>
+
+  <section id="competences">
+    <div class="wrap">
+      <div class="sec-head"><h2>Compétences</h2><span></span></div>
+      <div class="skills">
+        <div><h3>Cybersécurité &amp; GRC</h3><div class="chips key"><span>Analyse des risques SI</span><span>Gouvernance des habilitations (IAM/IGA)</span><span>Séparation des tâches</span><span>Contrôles compensatoires</span></div></div>
+        <div><h3>Référentiels &amp; réglementations</h3><div class="chips key"><span>ISO 27001</span><span>EBIOS RM</span><span>NIS2</span><span>DORA</span><span>RGPD</span><span>AI Act</span></div></div>
+        <div><h3>Gestion de projet &amp; AMOA</h3><div class="chips"><span>PMO</span><span>Coordination des parties prenantes</span><span>Conduite du changement</span><span>Reporting</span></div></div>
+        <div><h3>Outils</h3><div class="chips"><span>SAP GRC Access Control</span><span>SAP ECC / S/4HANA</span><span>Jira</span><span>Confluence</span><span>MS Project</span><span>Python</span></div></div>
+        <div><h3>Langues</h3><div class="chips"><span>Français, natif</span><span>Anglais, avancé (TOEIC 890)</span><span>Espagnol, intermédiaire</span></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <div class="wrap">
+      <h2>Envie d'échanger ? Écrivez-moi.</h2>
+      <div class="side">
+        <a class="mail" href="mailto:achrafjalalpro@gmail.com">achrafjalalpro@gmail.com</a>
+        <div class="actions" style="margin-top:.5rem">
+          <a class="btn btn-gold" href="mailto:achrafjalalpro@gmail.com">M'écrire</a>
+          <a class="btn btn-line" href="https://www.linkedin.com/in/achraf-jalal" target="_blank" rel="noopener">LinkedIn</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer><div class="wrap">© 2026 Achraf Jalal, Paris</div></footer>
+
+<script>
+  // Hero: light follows the cursor, portrait tilts slightly toward it.
+  (function(){
+    const hero = document.querySelector('.hero');
+    const inner = document.querySelector('.portrait-inner');
+    const still = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const touch = window.matchMedia('(hover: none)').matches;
+    if (still || touch) return;
+    let raf = null;
+    hero.addEventListener('pointermove', e => {
+      if (raf) return;
+      raf = requestAnimationFrame(() => {
+        raf = null;
+        const r = hero.getBoundingClientRect();
+        const x = (e.clientX - r.left) / r.width, y = (e.clientY - r.top) / r.height;
+        hero.style.setProperty('--mx', (x * 100) + '%');
+        hero.style.setProperty('--my', (y * 100) + '%');
+        inner.style.setProperty('--ry', ((x - .5) * 10) + 'deg');
+        inner.style.setProperty('--rx', ((.5 - y) * 8) + 'deg');
+      });
+    });
+    hero.addEventListener('pointerleave', () => {
+      inner.style.setProperty('--ry', '0deg');
+      inner.style.setProperty('--rx', '0deg');
+    });
+  })();
+</script>
+</body>
+</html>
