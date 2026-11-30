@@ -9,22 +9,22 @@
 <meta property="og:description" content="Gouvernance des accès, séparation des tâches SAP, conformité NIS2 / DORA et pilotage de projets SI.">
 <meta property="og:type" content="website">
 <meta property="og:image" content="https://achrafjalal.eu/photo.jpg">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230C3B46'/%3E%3Ctext x='32' y='43' font-family='Georgia,serif' font-size='30' fill='%23C8A15A' text-anchor='middle'%3EAJ%3C/text%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230E1533'/%3E%3Ctext x='32' y='43' font-family='Georgia,serif' font-size='30' fill='%23C8A15A' text-anchor='middle'%3EAJ%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Hanken+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
   :root{
-    --petrol:#0C3B46;
-    --petrol-deep:#072831;
-    --ivory:#FAFBFA;
-    --ink:#0F1E24;
-    --muted:#5A6A70;
-    --line:#DFE6E5;
+    --petrol:#0E1533;
+    --petrol-deep:#070B1C;
+    --ivory:#F7F8FC;
+    --ink:#0E1328;
+    --muted:#5B6277;
+    --line:#E3E6F0;
     --gold:#C8A15A;
     --gold-light:#E6CD98;
-    --aqua:#8FD3C9;
-    --tint:#EAF2F1;
+    --aqua:#7EE2B8;
+    --tint:#ECEFFA;
     --serif:"Instrument Serif", Georgia, serif;
     --sans:"Hanken Grotesk", system-ui, sans-serif;
   }
@@ -40,8 +40,9 @@
   .hero{position:relative;background:var(--petrol);color:#fff;overflow:hidden;isolation:isolate}
   .hero::before{ /* cursor-following light */
     content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;
-    background:radial-gradient(520px circle at var(--mx,70%) var(--my,40%), rgba(143,211,201,.22), transparent 62%),
-               radial-gradient(900px circle at 100% 0%, rgba(200,161,90,.14), transparent 60%),
+    background:radial-gradient(520px circle at var(--mx,70%) var(--my,40%), rgba(108,99,255,.30), transparent 62%),
+               radial-gradient(900px circle at 100% 0%, rgba(200,161,90,.16), transparent 60%),
+               radial-gradient(700px circle at 0% 100%, rgba(56,189,248,.12), transparent 60%),
                linear-gradient(160deg,var(--petrol) 0%,var(--petrol-deep) 100%);
     transition:background-position .2s;
   }
@@ -60,7 +61,7 @@
 
   .hero-grid{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);gap:clamp(2rem,5vw,4.5rem);align-items:center;padding:clamp(1.5rem,4vh,3.5rem) 0 clamp(3.5rem,8vh,6rem)}
   .status{display:inline-flex;align-items:center;gap:.55rem;font-size:.92rem;color:var(--aqua);font-weight:500}
-  .status::before{content:"";width:.5rem;height:.5rem;border-radius:50%;background:var(--aqua);box-shadow:0 0 0 4px rgba(143,211,201,.2)}
+  .status::before{content:"";width:.5rem;height:.5rem;border-radius:50%;background:var(--aqua);box-shadow:0 0 0 4px rgba(126,226,184,.2)}
   .hero h1{font-family:var(--serif);font-weight:400;font-size:clamp(3.4rem,8vw,6.4rem);line-height:.95;letter-spacing:-.01em;margin-top:1.1rem}
   .hero .role{font-size:clamp(1.15rem,2vw,1.4rem);line-height:1.45;margin-top:1.5rem;max-width:30ch;color:#fff;font-weight:500}
   .hero .intro{margin-top:1.25rem;max-width:50ch;color:rgba(255,255,255,.7)}
@@ -84,7 +85,7 @@
   .sec-head span{flex:1;height:1px;background:linear-gradient(90deg,var(--gold),transparent)}
 
   /* logos */
-  .logo{flex:none;width:112px;height:72px;border-radius:16px;background:#fff;border:1px solid var(--line);display:flex;align-items:center;justify-content:center;gap:10px;padding:0 12px;overflow:hidden;box-shadow:0 8px 20px -14px rgba(12,59,70,.45)}
+  .logo{flex:none;width:112px;height:72px;border-radius:16px;background:#fff;border:1px solid var(--line);display:flex;align-items:center;justify-content:center;gap:10px;padding:0 12px;overflow:hidden;box-shadow:0 8px 20px -14px rgba(14,21,51,.45)}
   .logo img{display:block;width:auto;height:auto;max-width:88px;max-height:46px;object-fit:contain}
   .logo.duo{width:150px}
   .logo.duo img{max-width:58px;max-height:50px}
@@ -112,7 +113,7 @@
   .edu-item .year{color:var(--petrol);font-weight:600;font-size:.9rem;margin-top:.5rem}
 
   /* project */
-  .project{position:relative;overflow:hidden;border-radius:24px;padding:2.5rem;background:linear-gradient(135deg,var(--petrol) 0%,var(--petrol-deep) 100%);color:#fff;display:grid;grid-template-columns:1fr auto;gap:2rem;align-items:start}
+  .project{position:relative;overflow:hidden;border-radius:24px;padding:2.5rem;background:linear-gradient(135deg,var(--petrol) 0%,var(--petrol-deep) 100%);color:#fff;display:block}
   .project::after{content:"";position:absolute;right:-120px;top:-120px;width:340px;height:340px;border-radius:50%;background:radial-gradient(circle,rgba(200,161,90,.35),transparent 70%)}
   .project h3{font-family:var(--serif);font-weight:400;font-size:clamp(1.8rem,3vw,2.4rem);line-height:1.1;max-width:22ch}
   .project p{margin-top:1rem;color:rgba(255,255,255,.78);max-width:62ch}
@@ -137,24 +138,36 @@
   footer{background:var(--petrol-deep);color:rgba(255,255,255,.5);font-size:.88rem;padding:1.5rem 0}
 
   @media (max-width:880px){
-    .hero-grid{grid-template-columns:1fr;gap:3rem;padding:2rem 0 4.5rem}
-    .portrait{justify-self:start;width:min(55vw,250px)}
+    .hero-grid{grid-template-columns:1fr;gap:1.75rem;padding:1rem 0 3.5rem}
     .hero-grid > .portrait{order:-1}
+    .portrait{justify-self:start;width:132px;perspective:none}
+    .portrait img{aspect-ratio:1;border-radius:50%;object-position:50% 22%;box-shadow:0 18px 40px -18px rgba(0,0,0,.6)}
+    .portrait-inner::before{border-radius:50%;transform:none;inset:-7px;border-width:1.5px}
+    .hero h1{margin-top:.6rem}
+    .hero .role{margin-top:1rem}
+    .actions{margin-top:1.75rem}
     .edu{grid-template-columns:1fr}
     .skills{grid-template-columns:1fr}
-    .project{grid-template-columns:1fr;padding:2rem}
-    .project .badge{justify-self:start;grid-row:1}
+    .project{padding:2rem}
     .contact .wrap{grid-template-columns:1fr}
     section{padding:4.5rem 0}
   }
   @media (max-width:560px){
-    .nav{justify-content:flex-start;padding:1.1rem 0}
-    .nav ul{gap:.4rem 1.1rem}
-    .nav ul a{font-size:.9rem}
+    .wrap{padding:0 1.25rem}
+    .nav{justify-content:flex-start;padding:1rem 0;margin:0 -1.25rem;overflow-x:auto;scrollbar-width:none;-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 1.25rem,#000 calc(100% - 2rem),transparent)}
+    .nav::-webkit-scrollbar{display:none}
+    .nav ul{flex-wrap:nowrap;gap:1.25rem;padding:0 1.25rem}
+    .nav ul a{font-size:.92rem;white-space:nowrap}
+    .hero h1{font-size:3.1rem}
+    .hero .role{font-size:1.1rem}
+    .hero .intro{font-size:.98rem}
+    .actions .btn{flex:1 1 auto;text-align:center;white-space:nowrap}
     .job{grid-template-columns:1fr;gap:.9rem}
     .timeline::before{display:none}
     .job h3{font-size:1.7rem}
-    .edu-item{flex-direction:column}
+    .edu-item{flex-direction:column;padding:1.3rem}
+    .project{padding:1.6rem}
+    .sec-head{margin-bottom:2rem}
   }
 </style>
 </head>
@@ -269,10 +282,9 @@
       <article class="project">
         <div style="position:relative;z-index:1">
           <h3>Analyse des conflits SoD assistée par IA</h3>
-          <p>Un outil open source qui détecte les conflits de séparation des tâches dans une extraction de rôles SAP, évalue leur niveau de risque et propose, grâce à un modèle de langage, une explication métier et des pistes de remédiation ou de contrôles compensatoires.</p>
-          <div class="stack"><span>Python</span><span>LLM</span><span>SAP SoD</span><span>Bientôt sur GitHub</span></div>
+          <p>Développement d'un outil open source qui détecte les conflits de séparation des tâches dans une extraction de rôles SAP, évalue leur niveau de risque et propose, grâce à un modèle de langage, une explication métier et des pistes de remédiation ou de contrôles compensatoires.</p>
+          <div class="stack"><span>Python</span><span>LLM</span><span>SAP SoD</span><span>Open source</span></div>
         </div>
-        <span class="badge">En cours</span>
       </article>
     </div>
   </section>
